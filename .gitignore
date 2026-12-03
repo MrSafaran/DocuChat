@@ -1,0 +1,25 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Environment Variables (keep .env.example)
+.env
+!.env.example
+
+# Python Cache & Build Files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local Test Data & Vector Index Artifacts
+*.pdf
+*.faiss
+*.pkl
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

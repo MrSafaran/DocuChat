@@ -1,0 +1,9 @@
+streamlit
+openai
+faiss-cpu
+rank-bm25
+numpy
+pypdf
+langchain-text-splitters
+sentence-transformers
+python-dotenv
